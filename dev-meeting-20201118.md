@@ -37,4 +37,4 @@ Finally he started looking into migrating from OMP to ppxlib. Sonja and Nathan s
 
 We briefly discussed the range of ocaml versions MDX supports atm. The reason why we maintain 4.02 compat is because merlin also does and uses mdx for its tests. We should soon be able to bump that lower bound as merlin will only build with the latests versions of the compiler. Once such a merlin is released, we'll bump the minimum ocaml version to 4.08.
 
-Nathan didn't work on MDX lately either.
+Nathan didn't work on MDX lately either but should have a bit more time to devote to it starting next week.
