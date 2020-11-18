@@ -7,6 +7,13 @@ Present at the meeting:
 
 ## Current plan
 
+- Etienne to fix the windows paths related issues in the test suite
+- Ulysse finishes the new MDX stanza
+- Guillaume looks into porting mdx to ppxlib
+- Sonja works on #269
+- Sonja adds a MDX tutorial to the README
+- Nathan reviews the huge pile of outstanding PRs
+
 ## Meeting notes
 
 Etienne has been working on making MDX compatible with windows, with help from @Julow and @tmattio. They identified three class of compatibility issues in mdx:
@@ -29,3 +36,5 @@ GUillaume rebased the PR with the new functions Ulysse needs for the mdx stanza 
 Finally he started looking into migrating from OMP to ppxlib. Sonja and Nathan should be able to help with this if needed.
 
 We briefly discussed the range of ocaml versions MDX supports atm. The reason why we maintain 4.02 compat is because merlin also does and uses mdx for its tests. We should soon be able to bump that lower bound as merlin will only build with the latests versions of the compiler. Once such a merlin is released, we'll bump the minimum ocaml version to 4.08.
+
+Nathan didn't work on MDX lately either.
