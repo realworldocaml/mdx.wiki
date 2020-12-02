@@ -19,3 +19,5 @@ Sonja and Nathan didn't have time to work on MDX since the last meeting.
 Ulysse almost finished the new stanza, there is some error reporting and documentation work remaining but it is working. Nathan will prepare a PR on RealWorldOcaml to make sure it works well over there and then will proceed to reviewing the dune and MDX PRs. It would be nice to get this merged soon!
 
 Another high priority thing is the 4.12 compat work done by @kit-ty-kate. Nothing too controversial here it seems so we should merge it ASAP and cut a release. Nathan will take care of this.
+
+We also briefly talked about the formatting of MDX blocks. This work has been on hold for a little while but we should bring it back up the priority list once the above items have been dealt with.
