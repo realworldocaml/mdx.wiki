@@ -3,6 +3,7 @@ Welcome to the mdx wiki!
 ## Dev meetings
 
 We have a videoconference meeting every two weeks. You can find the meeting notes here:
+- [09/06/2021](dev-meeting-20210609)
 - [24/02/2021](dev-meeting-20210224)
 - [27/01/2021](dev-meeting-20210127)
 - [13/01/2021](dev-meeting-20210113)
